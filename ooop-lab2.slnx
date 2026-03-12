@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="Model/Model.csproj" />
   <Project Path="ooop-lab2/ooop-lab2.csproj" />
 </Solution>
